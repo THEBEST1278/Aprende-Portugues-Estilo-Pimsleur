@@ -28,8 +28,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ea7905394c` | você se chama? | vo-SE si SHA-ma? | part of: ¿cómo te llamas? |  |
 | `04610122b4` | meu nome é | meu NO-mi é | me llamo… (mi nombre es) |  |
 | `eb375e3682` | muito prazer | MŨI-tu pra-ZER | mucho gusto |  |
-| `fbe323685f` | bem-vindo | bẽi-VĨ-du | {>bienvenido/bienvenida} (to a man) |  |
-| `f4d19697a9` | bem-vinda |  | example in the note for: {>bienvenido/bienvenida} |  |
+| `fbe323685f` | bem-vindo | bẽi-VĨ-du | bienvenido (to a man) |  |
+| `f4d19697a9` | bem-vinda |  | example in the note for: bienvenido |  |
 | `3eb982e3c4` | tchau | chau | chao, adiós |  |
 | `2d5e01489c` | até logo | a-TÉ LO-gu | hasta luego |  |
 | `933bd19cb6` | fica com Deus | FI-ka kõ deus | quédate con Dios |  |
@@ -38,8 +38,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d86ea3c00b` | tudo bem, graças a Deus. como você se chama? | TU-du bẽi, GRA-sas a deus. KO-mu vo-SE si SHA-ma? | conversation: Todo bien, gracias a Dios. ¿Cómo te llamas? |  |
 | `1dda55b774` | meu nome é… | meu NO-mi é… | conversation: Me llamo… (y di tu nombre) |  |
 | `90a121c0e4` | muito prazer! de onde você é? | MŨI-tu pra-ZER! dyi Õ-dyi vo-SE é? | conversation: ¡Mucho gusto! ¿De dónde eres? |  |
-| `a62b769a16` | sou mexicano. é a minha primeira vez no Brasil. | sou me-shi-KA-nu. é a MI-ña pri-MEI-ra vez nu bra-ZIU. | conversation: Soy {mexicano/mexicana}. Es mi primera vez en Brasil. |  |
-| `047bd55f13` | nossa! bem-vinda! | NÓ-sa! bẽi-VĨ-da! | conversation: ¡Guau! ¡{>Bienvenido/Bienvenida}! |  |
+| `a62b769a16` | sou mexicano. é a minha primeira vez no Brasil. | sou me-shi-KA-nu. é a MI-ña pri-MEI-ra vez nu bra-ZIU. | conversation: Soy mexicano. Es mi primera vez en Brasil. |  |
+| `047bd55f13` | nossa! bem-vinda! | NÓ-sa! bẽi-VĨ-da! | conversation: ¡Guau! ¡Bienvenida! |  |
 | `0f1fc4db8c` | obrigado! | o-bri-GA-du! | conversation: ¡Gracias! |  |
 | `733fb404a3` | tchau, fica com Deus! | chau, FI-ka kõ deus! | conversation: ¡Chao, quédate con Dios! |  |
 | `e71c2af4ac` | tchau, até logo! | chau, a-TÉ LO-gu! | conversation: ¡Chao, hasta luego! |  |
@@ -201,17 +201,17 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `eb22bd0e6b` | para dois | PA-ra dois | part of: una mesa para dos |  |
 | `51ce81375a` | o cardápio, por favor | u kar-DA-piu, pur fa-VOR | el menú, por favor |  |
 | `38bb9819b5` | o que você recomenda? | u ki vo-SE je-ko-MẼ-da? | ¿qué me recomiendas? |  |
-| `f662d2f7c5` | sou vegetariano | sou ve-zhe-ta-RIA-nu | soy {vegetariano/vegetariana} |  |
+| `f662d2f7c5` | sou vegetariano | sou ve-zhe-ta-RIA-nu | soy vegetariano |  |
 | `9c56e32433` | sem carne | sẽi KAR-ni | sin carne |  |
 | `f922ae4392` | arroz e feijão | a-JOZ i fei-ZHÃU | arroz con frijoles |  |
 | `d7d753aa81` | está uma delícia | is-TA U-ma de-LI-sia | está delicioso |  |
 | `0d86163644` | esquisito |  | example in the note for: está delicioso |  |
 | `e50c55e537` | bom apetite | bõ a-pe-TI-chi | buen provecho |  |
-| `d035dafbbc` | estou satisfeito | is-TOU sa-chis-FEI-tu | estoy {lleno/llena} |  |
+| `d035dafbbc` | estou satisfeito | is-TOU sa-chis-FEI-tu | estoy lleno |  |
 | `54409dd7d9` | boa tarde. uma mesa para dois, por favor. | BO-a TAR-dyi. U-ma ME-za PA-ra dois, pur fa-VOR. | conversation: Buenas tardes. Una mesa para dos, por favor. |  |
 | `19f1096317` | claro. aqui está o cardápio. | KLA-ru. a-KI is-TA u kar-DA-piu. | conversation: Claro. Aquí está el menú. |  |
 | `0cdb31c106` | o churrasco é uma delícia. | u shu-JAS-ku é U-ma de-LI-sia. | conversation: El asado está delicioso. |  |
-| `195643e654` | sou vegetariano. | sou ve-zhe-ta-RIA-nu. | conversation: Soy {vegetariano/vegetariana}. |  |
+| `195643e654` | sou vegetariano. | sou ve-zhe-ta-RIA-nu. | conversation: Soy vegetariano. |  |
 | `8b5b1bfcbc` | então arroz, feijão e salada, sem carne. | ẽ-TÃU a-JOZ, fei-ZHÃU i sa-LA-da, sẽi KAR-ni. | conversation: Entonces arroz, frijoles y ensalada, sin carne. |  |
 | `abdc033c3c` | perfeito! | per-FEI-tu! | conversation: ¡Perfecto! |  |
 | `d4177c83b6` | bom apetite! | bõ a-pe-TI-chi! | conversation: ¡Buen provecho! |  |
@@ -253,7 +253,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ae94dadec0` | é perto | é PÉR-tu | está cerca |  |
 | `fbf9a2a2c4` | é ali | é a-LI | es ahí |  |
 | `7150378604` | dá pra ir a pé? | da pra ir a pé? | ¿se puede ir a pie? |  |
-| `7a039a7b60` | estou perdido | is-TOU per-DYI-du | estoy {perdido/perdida} |  |
+| `7a039a7b60` | estou perdido | is-TOU per-DYI-du | estoy perdido |  |
 | `1c9053210b` | com licença, como chego na praia? | kõ li-SẼ-sa, KO-mu SHE-gu na PRAI-a? | conversation: Con permiso, ¿cómo llego a la playa? |  |
 | `93f977004b` | vai em frente e vira à esquerda. | vai ẽi FRẼ-chi i VI-ra a is-KER-da. | conversation: Sigue derecho y dobla a la izquierda. |  |
 | `ad513bc9ce` | não, é perto. | nãu, é PÉR-tu. | conversation: No, está cerca. |  |
@@ -287,9 +287,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Portugués | Guía | Significado | Recorded |
 |---|---|---|---|---|
-| `dd9b00a4f4` | bem-vindo ao Brasil | bẽi-VĨ-du au bra-ZIU | {>bienvenido/bienvenida} a Brasil (to a man) |  |
-| `825e114b37` | ao Brasil | au bra-ZIU | part of: {>bienvenido/bienvenida} a Brasil |  |
-| `08ecf970b3` | bem-vinda ao Brasil | bẽi-VĨ-da au bra-ZIU | {>bienvenido/bienvenida} a Brasil (to a woman) |  |
+| `dd9b00a4f4` | bem-vindo ao Brasil | bẽi-VĨ-du au bra-ZIU | bienvenido a Brasil (to a man) |  |
+| `825e114b37` | ao Brasil | au bra-ZIU | part of: bienvenido a Brasil |  |
+| `08ecf970b3` | bem-vinda ao Brasil | bẽi-VĨ-da au bra-ZIU | bienvenida a Brasil (to a woman) |  |
 | `5d4ab534b5` | aqui está o meu passaporte | a-KI is-TA u meu pa-sa-PÓR-chi | aquí está mi pasaporte |  |
 | `229c7fe759` | o meu passaporte | u meu pa-sa-PÓR-chi | part of: aquí está mi pasaporte |  |
 | `e1816e3f1f` | estou aqui de férias | is-TOU a-KI dyi FÉ-rias | estoy aquí de vacaciones |  |
@@ -306,7 +306,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d9fc579e3c` | não, estou aqui de férias. | nãu, is-TOU a-KI dyi FÉ-rias. | conversation: No, estoy aquí de vacaciones. |  |
 | `ddafef11ad` | por quanto tempo? | pur KUÃ-tu TẼ-pu? | conversation: ¿Por cuánto tiempo? |  |
 | `19a46594f5` | por duas semanas. vou ficar num hotel. | pur DU-as se-MA-nas. vou fi-KAR nũ o-TÉU. | conversation: Por dos semanas. Me voy a quedar en un hotel. |  |
-| `2128716b51` | bem-vinda ao Brasil! | bẽi-VĨ-da au bra-ZIU! | conversation: ¡{>Bienvenido/Bienvenida} a Brasil! |  |
+| `2128716b51` | bem-vinda ao Brasil! | bẽi-VĨ-da au bra-ZIU! | conversation: ¡Bienvenida a Brasil! |  |
 
 ## Unidad 13 · El hotel
 
@@ -339,17 +339,17 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `1e6b3dd9cc` | onde você mora? | Õ-dyi vo-SE MÓ-ra? | ¿dónde vives? |  |
 | `3a37a52981` | eu moro no México | eu MÓ-ru nu MÉ-shi-ku | vivo en México |  |
 | `acd62f481b` | de onde você é? | dyi Õ-dyi vo-SE é? | ¿de dónde eres? |  |
-| `b28fbb9337` | sou mexicano | sou me-shi-KA-nu | soy {mexicano/mexicana} |  |
-| `2add3afc01` | sou colombiano |  | example in the note for: soy {mexicano/mexicana} |  |
-| `e9a67e041b` | sou argentina |  | example in the note for: soy {mexicano/mexicana} |  |
+| `b28fbb9337` | sou mexicano | sou me-shi-KA-nu | soy mexicano |  |
+| `2add3afc01` | sou colombiano |  | example in the note for: soy mexicano |  |
+| `e9a67e041b` | sou argentina |  | example in the note for: soy mexicano |  |
 | `37d413fd2d` | você trabalha com o quê? | vo-SE tra-BA-lia kõ u KE? | ¿en qué trabajas? |  |
 | `59115c1e1e` | trabalho com tecnologia | tra-BA-liu kõ tek-no-lo-ZHI-a | trabajo en tecnología |  |
 | `5957bf1d6a` | sou estudante | sou is-tu-DÃ-chi | soy estudiante |  |
 | `c7c6c995b2` | quantos anos você tem? | KUÃ-tus A-nus vo-SE tẽi? | ¿cuántos años tienes? |  |
 | `8785755fd2` | tenho trinta anos | TE-ñu TRĨ-ta A-nus | tengo treinta años |  |
-| `2f9675fd71` | você é casado? | vo-SE é ka-ZA-du? | ¿eres {>casado/casada}? (to a man) |  |
-| `6ada78d8b2` | você é casada? | vo-SE é ka-ZA-da? | ¿eres {>casado/casada}? (to a woman) |  |
-| `ba9724fe20` | sou casado | sou ka-ZA-du | soy {casado/casada} |  |
+| `2f9675fd71` | você é casado? | vo-SE é ka-ZA-du? | ¿eres casado? (to a man) |  |
+| `6ada78d8b2` | você é casada? | vo-SE é ka-ZA-da? | ¿eres casada? (to a woman) |  |
+| `ba9724fe20` | sou casado | sou ka-ZA-du | soy casado |  |
 | `bbcb290a62` | é a minha primeira vez no Brasil | é a MI-ña pri-MEI-ra vez nu bra-ZIU | es mi primera vez en Brasil |  |
 | `0d04e65738` | no Brasil | nu bra-ZIU | part of: es mi primera vez en Brasil |  |
 | `6ede1d9a1c` | eu moro no México. | eu MÓ-ru nu MÉ-shi-ku. | conversation: Vivo en México. |  |
@@ -479,20 +479,20 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | File name | Portugués | Guía | Significado | Recorded |
 |---|---|---|---|---|
 | `3e867e1a45` | estou feliz | is-TOU fe-LIS | estoy feliz |  |
-| `3759f341e6` | estou cansado | is-TOU kã-SA-du | estoy {cansado/cansada} |  |
+| `3759f341e6` | estou cansado | is-TOU kã-SA-du | estoy cansado |  |
 | `5f02cfb898` | estou triste | is-TOU TRIS-chi | estoy triste |  |
-| `fd33be7e66` | estou entediado | is-TOU ẽ-te-dyi-A-du | estoy {aburrido/aburrida} |  |
-| `c1b44ddce8` | estou animado | is-TOU a-ni-MA-du | estoy {emocionado/emocionada} |  |
-| `949131195f` | estou preocupado | is-TOU pre-o-ku-PA-du | estoy {preocupado/preocupada} |  |
-| `32b274948d` | você está cansado? | vo-SE is-TA kã-SA-du? | ¿estás {>cansado/cansada}? (to a man) |  |
-| `41f3a24680` | você está cansada? | vo-SE is-TA kã-SA-da? | ¿estás {>cansado/cansada}? (to a woman) |  |
+| `fd33be7e66` | estou entediado | is-TOU ẽ-te-dyi-A-du | estoy aburrido |  |
+| `c1b44ddce8` | estou animado | is-TOU a-ni-MA-du | estoy emocionado |  |
+| `949131195f` | estou preocupado | is-TOU pre-o-ku-PA-du | estoy preocupado |  |
+| `32b274948d` | você está cansado? | vo-SE is-TA kã-SA-du? | ¿estás cansado? (to a man) |  |
+| `41f3a24680` | você está cansada? | vo-SE is-TA kã-SA-da? | ¿estás cansada? (to a woman) |  |
 | `92d15daadc` | você está bem? | vo-SE is-TA bẽi? | ¿estás bien? |  |
 | `36507150a3` | não se preocupa | nãu si pre-o-KU-pa | no te preocupes |  |
 | `f1d4cec887` | que bom | ki bõ | qué bueno |  |
 | `773be96fed` | estou com saudade de você | is-TOU kõ sau-DA-dyi dyi vo-SE | te extraño |  |
 | `166561a6e6` | de você | dyi vo-SE | part of: te extraño |  |
 | `2654790075` | oi! você está bem? | oi! vo-SE is-TA bẽi? | conversation: ¡Hola! ¿Estás bien? |  |
-| `fbf251931c` | estou cansado e um pouco preocupado. | is-TOU kã-SA-du i ũ POU-ku pre-o-ku-PA-du. | conversation: Estoy {cansado/cansada} y un poco {preocupado/preocupada}. |  |
+| `fbf251931c` | estou cansado e um pouco preocupado. | is-TOU kã-SA-du i ũ POU-ku pre-o-ku-PA-du. | conversation: Estoy cansado y un poco preocupado. |  |
 | `31c2fd3a16` | não se preocupa. vai dar tudo certo. | nãu si pre-o-KU-pa. vai dar TU-du SÉR-tu. | conversation: No te preocupes. Todo va a salir bien. |  |
 | `f17c9f0be2` | obrigado. e você? | o-bri-GA-du. i vo-SE? | conversation: Gracias. ¿Y tú? |  |
 | `7617ced4ec` | estou feliz! amanhã começo as férias. | is-TOU fe-LIS! a-ma-ÑÃ ko-ME-su as FÉ-rias. | conversation: ¡Estoy feliz! Mañana empiezo las vacaciones. |  |
@@ -510,8 +510,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7b3d08cfdc` | onde tem uma farmácia? | Õ-dyi tẽi U-ma far-MA-sia? | ¿dónde hay una farmacia? |  |
 | `95dc09c683` | preciso de um médico | pre-SI-zu dyi ũ MÉ-dyi-ku | necesito un médico |  |
 | `40bc56405c` | chama uma ambulância | SHA-ma U-ma ã-bu-LÃ-sia | llama una ambulancia |  |
-| `e2d33b30a3` | sou alérgico a amendoim | sou a-LÉR-zhi-ku a a-mẽ-do-Ĩ | soy {alérgico/alérgica} al cacahuate |  |
-| `a8d6918897` | a amendoim | a a-mẽ-do-Ĩ | part of: soy {alérgico/alérgica} al cacahuate |  |
+| `e2d33b30a3` | sou alérgico a amendoim | sou a-LÉR-zhi-ku a a-mẽ-do-Ĩ | soy alérgico al cacahuate |  |
+| `a8d6918897` | a amendoim | a a-mẽ-do-Ĩ | part of: soy alérgico al cacahuate |  |
 | `65bd3539ee` | remédio | je-MÉ-diu | medicina |  |
 | `eee1953ed4` | melhoras | me-LIÓ-ras | que te mejores |  |
 | `c66c104478` | saúde | sa-U-dyi | salud (después de un estornudo) |  |
@@ -519,7 +519,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `36202cc281` | boa tarde. não estou me sentindo bem. | BO-a TAR-dyi. nãu is-TOU mi sẽ-CHĨ-du bẽi. | conversation: Buenas tardes. No me siento bien. |  |
 | `69cb05ab96` | o que você está sentindo? | u ki vo-SE is-TA sẽ-CHĨ-du? | conversation: ¿Qué siente? |  |
 | `1782c3f334` | estou com dor de cabeça. | is-TOU kõ dor dyi ka-BE-sa. | conversation: Me duele la cabeza. |  |
-| `ac422a4e0f` | você é alérgica a algum remédio? | vo-SE é a-LÉR-zhi-ka a au-GŨ je-MÉ-diu? | conversation: ¿Es {>alérgico/alérgica} a alguna medicina? |  |
+| `ac422a4e0f` | você é alérgica a algum remédio? | vo-SE é a-LÉR-zhi-ka a au-GŨ je-MÉ-diu? | conversation: ¿Es alérgica a alguna medicina? |  |
 | `6a3356ab2d` | não. | nãu. | conversation: No. |  |
 | `87061ec86f` | então aqui está. melhoras! | ẽ-TÃU a-KI is-TA. me-LIÓ-ras! | conversation: Entonces aquí está. ¡Que se mejore! |  |
 | `06cf8deacf` | muito obrigado. | MŨI-tu o-bri-GA-du. | conversation: Muchas gracias. |  |
@@ -841,7 +841,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Portugués | Guía | Significado | Recorded |
 |---|---|---|---|---|
-| `00ba09a2f2` | porque estou cansado | pur-KE is-TOU kã-SA-du | porque estoy {cansado/cansada} |  |
+| `00ba09a2f2` | porque estou cansado | pur-KE is-TOU kã-SA-du | porque estoy cansado |  |
 | `849e67984a` | por quê? porque é tarde | pur KE? pur-KE é TAR-dyi | ¿por qué? porque es tarde |  |
 | `2573142cc5` | se eu tiver tempo | si eu chi-VER TẼ-pu | si tengo tiempo |  |
 | `4264f541b7` | se você quiser | si vo-SE ki-ZER | si quieres |  |
@@ -856,7 +856,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4622868210` | você tem razão | vo-SE tẽi ja-ZÃU | part of: creo que tienes razón |  |
 | `abe57aa469` | vamos sair hoje à noite? | VA-mus sa-IR O-zhi a NOI-chi? | conversation: ¿Salimos hoy en la noche? |  |
 | `4b47978e7d` | quero, mas não posso. | KÉ-ru, mas nãu PÓ-su. | conversation: Quiero, pero no puedo. |  |
-| `e329f6fd40` | porque estou cansado, e amanhã trabalho. | pur-KE is-TOU kã-SA-du, i a-ma-ÑÃ tra-BA-liu. | conversation: Porque estoy {cansado/cansada}, y mañana trabajo. |  |
+| `e329f6fd40` | porque estou cansado, e amanhã trabalho. | pur-KE is-TOU kã-SA-du, i a-ma-ÑÃ tra-BA-liu. | conversation: Porque estoy cansado, y mañana trabajo. |  |
 | `048168565e` | se você quiser, a gente vai pra praia no sábado. | si vo-SE ki-ZER, a ZHẼ-chi vai pra PRAI-a nu SA-ba-du. | conversation: Si quieres, vamos a la playa el sábado. |  |
 | `516fff1c5c` | acho que você tem razão. vamos ver! | A-shu ki vo-SE tẽi ja-ZÃU. VA-mus ver! | conversation: Creo que tienes razón. ¡Vamos a ver! |  |
 
