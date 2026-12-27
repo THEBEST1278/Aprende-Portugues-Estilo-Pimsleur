@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 758 recorded so far.
+For a woman: these are the forms a woman says. 0 of 790 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -958,3 +958,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `878091e5de` | licença | li-SẼ-sa | example for ç: permiso |  |
 | `fc42828ba3` | queijo | KEI-zhu | name of qu (letter) |  |
 | `0dfe88860a` | quem | kẽi | example for qu: quién |  |
+
+## Short texts
+
+| File name | Portugués | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `b63b53367b` | aberto | a-BÉR-tu | Letreros en la calle: Abierto |  |
+| `bd35b36064` | fechado hoje | fe-SHA-du O-zhi | Letreros en la calle: Cerrado hoy |  |
+| `a55079e6b8` | saída | sa-I-da | Letreros en la calle: Salida |  |
+| `b36a4b1fba` | farmácia | far-MA-sia | Letreros en la calle: Farmacia |  |
+| `272e66e96c` | oi! meu nome é Ana. | oi! meu NO-mi é A-na. | Ana se presenta: ¡Hola! Me llamo Ana. |  |
+| `e69f645b8b` | eu moro em São Paulo. | eu MÓ-ru ẽi sãu PAU-lu. | Ana se presenta: Vivo en São Paulo. |  |
+| `3f4137651b` | tenho trinta anos e sou professora. | TE-ñu TRĨ-ta A-nus i sou pru-fe-SO-ra. | Ana se presenta: Tengo treinta años y soy maestra. |  |
+| `1beb3f5753` | sou casada e tenho dois filhos. | sou ka-ZA-da i TE-ñu dois FI-lius. | Ana se presenta: Estoy casada y tengo dos hijos. |  |
+| `9eb70e3398` | eu gosto de música. | eu GÓS-tu dyi MU-zi-ka. | Ana se presenta: Me gusta la música. |  |
+| `eda92094c2` | por favor, vai no mercado. | pur fa-VOR, vai nu mer-KA-du. | La lista de compras: Por favor, ve al mercado. |  |
+| `3c67aee0ca` | a gente precisa de pão, leite e ovos. | a ZHẼ-chi pre-SI-za dyi pãu, LEI-chi i Ó-vus. | La lista de compras: Necesitamos pan, leche y huevos. |  |
+| `3eb99954de` | e um quilo de tomate. | i ũ KI-lu dyi to-MA-chi. | La lista de compras: Y un kilo de tomates. |  |
+| `2fd3bd112b` | não compra peixe: é caro demais. | nãu KÕ-pra PEI-shi: é KA-ru dyi-MAIS. | La lista de compras: No compres pescado: es demasiado caro. |  |
+| `efa0e50fc9` | obrigada! até hoje à noite. | o-bri-GA-da! a-TÉ O-zhi a NOI-chi. | La lista de compras: ¡Gracias! Nos vemos esta noche. |  |
+| `579a7b7af3` | oi! agora estou em Salvador. | oi! a-GÓ-ra is-TOU ẽi sau-va-DOR. | Un mensaje desde Salvador: ¡Hola! Ahora estoy en Salvador. |  |
+| `71d2f4df55` | é a minha primeira vez aqui, e é muito lindo. | é a MI-ña pri-MEI-ra vez a-KI, i é MŨI-tu LĨ-du. | Un mensaje desde Salvador: Es mi primera vez aquí, y es muy bonito. |  |
+| `f6efa5d898` | ontem fui no museu. | Õ-tẽi fui nu mu-ZEU. | Un mensaje desde Salvador: Ayer fui al museo. |  |
+| `2c9610a544` | a comida é muito boa, e é barata. | a ku-MI-da é MŨI-tu BO-a, i é ba-RA-ta. | Un mensaje desde Salvador: La comida es muy buena y es barata. |  |
+| `16b5f267c2` | amanhã vai chover, então vou ficar no hotel. | a-ma-ÑÃ vai sho-VER, ẽ-TÃU vou fi-KAR nu o-TÉU. | Un mensaje desde Salvador: Mañana va a llover, así que me quedo en el hotel. |  |
+| `12c618ae71` | estou com saudade de você! | is-TOU kõ sau-DA-dyi dyi vo-SE! | Un mensaje desde Salvador: ¡Te extraño! |  |
+| `0ab3113324` | oi, meu amor! como você está hoje? | oi, meu a-MOR! KO-mu vo-SE is-TA O-zhi? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `4162a8705e` | sua mãe disse que você está com febre. | SU-a mãi DYI-si ki vo-SE is-TA kõ FÉ-bri. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `7ca25daa4d` | bebe chá e dorme muito. | BÉ-bi sha i DÓR-mi MŨI-tu. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `e9114d0e87` | não vai pro trabalho amanhã. | nãu vai pru tra-BA-liu a-ma-ÑÃ. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `c90371ba30` | eu oro por você todo dia. | eu Ó-ru pur vo-SE TO-du DYI-a. | Un mensaje de la abuela: Oro por ti todos los días. |  |
+| `10a9c1690a` | melhoras! Deus te abençoe! | me-LIÓ-ras! deus chi a-bẽ-SO-i! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `10a23d1ea4` | um dia, a Júlia foi no mercado. | ũ DYI-a, a ZHU-lia foi nu mer-KA-du. | La billetera perdida: Un día, Júlia fue al mercado. |  |
+| `7b4542051b` | de repente ela disse: "onde está a minha carteira?" | dyi je-PẼ-chi É-la DYI-si: "Õ-dyi is-TA a MI-ña kar-TEI-ra?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `193e1cae6a` | ela estava muito preocupada. | É-la is-TA-va MŨI-tu pre-o-ku-PA-da. | La billetera perdida: Estaba muy preocupada. |  |
+| `f693e4f038` | um homem disse: "essa é a sua carteira?" | ũ O-mẽi DYI-si: "É-sa é a SU-a kar-TEI-ra?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `ec69861327` | "sim! obrigada!", disse a Júlia. | "sĩ! o-bri-GA-da!", DYI-si a ZHU-lia. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Júlia. |  |
+| `5c1835147d` | no final ela estava feliz. "graças a Deus!" | nu fi-NAU É-la is-TA-va fe-LIS. "GRA-sas a deus!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |

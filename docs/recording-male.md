@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 758 recorded so far.
+For a man: these are the forms a man says. 0 of 773 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -958,3 +958,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `878091e5de` | licença | li-SẼ-sa | example for ç: permiso |  |
 | `fc42828ba3` | queijo | KEI-zhu | name of qu (letter) |  |
 | `0dfe88860a` | quem | kẽi | example for qu: quién |  |
+
+## Short texts
+
+| File name | Portugués | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `b63b53367b` | aberto | a-BÉR-tu | Letreros en la calle: Abierto |  |
+| `bd35b36064` | fechado hoje | fe-SHA-du O-zhi | Letreros en la calle: Cerrado hoy |  |
+| `a55079e6b8` | saída | sa-I-da | Letreros en la calle: Salida |  |
+| `b36a4b1fba` | farmácia | far-MA-sia | Letreros en la calle: Farmacia |  |
+| `307390da30` | oi! desculpa, estou atrasado. | oi! dyis-KUU-pa, is-TOU a-tra-ZA-du. | Un amigo que llega tarde: ¡Hola! Perdón, voy tarde. |  |
+| `871ffe7189` | está chovendo muito. | is-TA sho-VẼ-du MŨI-tu. | Un amigo que llega tarde: Está lloviendo mucho. |  |
+| `baba28ca20` | estou no ônibus. | is-TOU nu Ô-ni-bus. | Un amigo que llega tarde: Estoy en el autobús. |  |
+| `2ef11d6650` | chego no café em dez minutos. | SHE-gu nu ka-FÉ ẽi déis mi-NU-tus. | Un amigo que llega tarde: Llego al café en diez minutos. |  |
+| `350dce4e85` | estou com muita fome! até logo! | is-TOU kõ MŨI-ta FÓ-mi! a-TÉ LO-gu! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `10a23d1ea4` | um dia, a Júlia foi no mercado. | ũ DYI-a, a ZHU-lia foi nu mer-KA-du. | La billetera perdida: Un día, Júlia fue al mercado. |  |
+| `7b4542051b` | de repente ela disse: "onde está a minha carteira?" | dyi je-PẼ-chi É-la DYI-si: "Õ-dyi is-TA a MI-ña kar-TEI-ra?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `193e1cae6a` | ela estava muito preocupada. | É-la is-TA-va MŨI-tu pre-o-ku-PA-da. | La billetera perdida: Estaba muy preocupada. |  |
+| `f693e4f038` | um homem disse: "essa é a sua carteira?" | ũ O-mẽi DYI-si: "É-sa é a SU-a kar-TEI-ra?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `ec69861327` | "sim! obrigada!", disse a Júlia. | "sĩ! o-bri-GA-da!", DYI-si a ZHU-lia. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Júlia. |  |
+| `5c1835147d` | no final ela estava feliz. "graças a Deus!" | nu fi-NAU É-la is-TA-va fe-LIS. "GRA-sas a deus!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |

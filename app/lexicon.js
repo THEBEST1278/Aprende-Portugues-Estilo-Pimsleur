@@ -553,3 +553,20 @@ return {
   "zero": L("cero", ["cero"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "Ana": { en: "Ana (un nombre)", match: ["ana"] },
+  "professora": { en: "profesora", match: [] },
+  "ovos": { en: "huevos", match: ["huevos"] },
+  "compra": { en: "compra", match: [] },
+  "comida": { en: "comida", match: ["comida"] },
+  "barata": { en: "barata", match: ["barata"] },
+  "sua": { en: "tu; su", match: ["tu"] },
+  "disse": { en: "dijo", match: ["dijo"] },
+  "febre": { en: "fiebre", match: ["fiebre"] },
+  "bebe": { en: "toma, bebe", match: ["toma"] },
+  "dorme": { en: "duerme", match: ["duerme"] },
+  "Júlia": { en: "Júlia (un nombre)", match: ["júlia"] },
+  "homem": { en: "un hombre", match: ["un hombre"] },
+});
