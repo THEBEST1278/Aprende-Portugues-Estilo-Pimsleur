@@ -29,3 +29,10 @@ ver el camino. De 15 a 30 minutos al día.
 - **Sonidos › Leer:** las frases que ya sabes de oído, escritas en portugués, para leerlas en voz alta.
 - Unidades 23 a 28, y luego el nivel A2: el pasado, los planes, contar una historia.
 - Aprende una canción: *Ciranda, Cirandinha* o *Peixe Vivo*.
+
+## Después del primer mes
+
+El nivel B1 (Unidades 39 a 50): cómo eran las cosas antes (*a gente morava no interior*), los deseos (*quero que você
+venha*), qué harías si pudieras (*se eu tivesse tempo, eu iria*) y situaciones reales, como rentar un departamento o
+una entrevista de trabajo. Las conversaciones son más largas. Si los verbos se te hacen pesados, repasa primero las
+Unidades 29 a 38 durante una semana.

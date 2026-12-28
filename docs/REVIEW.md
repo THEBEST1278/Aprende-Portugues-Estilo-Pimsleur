@@ -32,3 +32,12 @@ the word meanings in [app/lexicon.js](../app/lexicon.js).
 | `-r` (sound) | The final *r* is described as soft, like a light Spanish j in Rio. Clear enough for all regions? |
 | `polvo`, `vaso`, `copo` (false friends) | Are the Spanish meanings right for Brazil? |
 | pairs | *pau* is used as *palo* in the listening pairs. Change it if it feels wrong in a course. |
+| All of B1 | Units 39 to 50, their conversations and the five longer texts: written by the author, not read by a native speaker yet. |
+| `went-to-sea`, `church-with-me` | *ia pra praia*, *ir na igreja*: the course writes *pra* and *na* as people speak. Fine? |
+| `wish-could` | *quem me dera poder ir*: do people still say it, or *queria tanto poder ir*? |
+| `could-go-together` | *a gente podia ir junto*: or *juntos*? |
+| `utilities` | *o condomínio está incluído?*: the right question to ask? |
+| `deposit` | *de quanto é o depósito?*: or *o caução*, *a caução*? |
+| `pets` | *aceita animais?*: or *aceita pet?* |
+| `asked-wait` | *ele pediu pra eu esperar ele*: natural when speaking? |
+| `forgive-us` | *perdoa a gente* in a prayer: or *nos perdoa*? |

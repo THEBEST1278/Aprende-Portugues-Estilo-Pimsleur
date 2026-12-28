@@ -52,7 +52,8 @@ graban en [record.html](record.html), con los pasos de [docs/RECORDING-GUIDE.md]
 
 ## Estado
 
-- **38 unidades (A1 y A2)**: 402 frases, 38 conversaciones, frases nuevas para escuchar, 5 canciones.
+- **50 unidades (A1, A2 y B1)**: 546 frases, 50 conversaciones, frases nuevas para escuchar, 5 canciones.
+- El nivel B1 (Unidades 39 a 50) todavía no lo ha leído un hablante nativo de portugués.
 - Cada frase debe revisarla un hablante nativo: [docs/REVIEW.md](docs/REVIEW.md).
 
 ## Cómo está organizado

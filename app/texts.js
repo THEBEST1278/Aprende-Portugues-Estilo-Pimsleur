@@ -83,4 +83,67 @@ window.TEXTS = [
     ["¿Qué le faltaba?", "La billetera", "El teléfono", "La llave"],
     ["¿Quién la tenía?", "Un hombre", "Una amiga", "Su esposo"],
   ] },
+  // ----- B1 -----
+  { key: "grandma-story", level: "B1", after: "used-to", voice: "female", title: "Cuando era niña", kind: "Un recuerdo", lines: [
+    ["quando eu era menina, eu morava numa cidade muito pequena.", "KUÃ-du eu É-ra me-NI-na, eu mo-RA-va NU-ma si-DA-dyi MŨI-tu pe-KE-na.", "Cuando era niña, vivía en un pueblo muy chico."],
+    ["não tinha luz, e à noite meu pai contava histórias pra gente.", "nãu CHI-ña lus, i a NOI-chi meu pai kõ-TA-va is-TÓ-rias pra ZHẼ-chi.", "No había luz, y en la noche mi papá nos contaba historias."],
+    ["meus irmãos e eu andávamos uma hora pra chegar na escola.", "meus ir-MÃUS i eu ã-DA-va-mus U-ma Ó-ra pra she-GAR na is-KÓ-la.", "Mis hermanos y yo caminábamos una hora para llegar a la escuela."],
+    ["um dia começou a chover, e o rio subiu muito rápido.", "ũ DYI-a ko-me-SOU a sho-VER, i u JI-u su-BIU MŨI-tu JA-pi-du.", "Un día empezó a llover, y el río subió muy rápido."],
+    ["a gente não podia voltar pra casa, e um homem nos levou no cavalo dele.", "a ZHẼ-chi nãu po-DYI-a vou-TAR pra KA-za, i ũ O-mẽi nus le-VOU nu ka-VA-lu DE-li.", "No podíamos volver a la casa, y un hombre nos llevó en su caballo."],
+    ["hoje tem uma ponte, mas eu ainda me lembro daquele cavalo.", "O-zhi tẽi U-ma PÕ-chi, mas eu a-Ĩ-da mi LẼ-bru da-KE-li ka-VA-lu.", "Hoy hay un puente, pero todavía me acuerdo de aquel caballo."],
+  ], questions: [
+    ["¿Cómo iban los niños a la escuela?", "A pie", "En autobús", "A caballo"],
+    ["¿Por qué no podían volver a casa?", "El río había subido", "Estaba oscuro", "El puente se había roto"],
+    ["¿Qué hay hoy que antes no había?", "Un puente", "Una escuela", "Un río"],
+  ] },
+  { key: "apartment-ad", level: "B1", after: "renting", voice: "male", title: "Se renta departamento", kind: "Un anuncio", lines: [
+    ["aluga-se apartamento no centro, perto do metrô.", "a-LU-ga-si a-par-ta-MẼ-tu nu SẼ-tru, PÉR-tu du me-TRO.", "Se renta departamento en el centro, cerca del metro."],
+    ["dois quartos, um banheiro, cozinha com fogão e geladeira.", "dois KUAR-tus, ũ ba-ÑEI-ru, ko-ZI-ña kõ fo-GÃU i zhe-la-DEI-ra.", "Dos recámaras, un baño, cocina con estufa y refri."],
+    ["aluguel: dois mil reais por mês, mais um mês de depósito.", "a-lu-GUÉU: dois miu je-AIS pur meis, mais ũ meis dyi de-PÓ-zi-tu.", "Renta: dos mil reales al mes, más un mes de depósito."],
+    ["a água está incluída. a luz e a internet não estão incluídas.", "a A-gua is-TA ĩ-klu-I-da. a lus i a ĩ-ter-NÉ-chi nãu is-TÃU ĩ-klu-I-das.", "El agua está incluida. La luz y el internet no están incluidos."],
+    ["não aceita animais.", "nãu a-SEI-ta a-ni-MAIS.", "No se aceptan mascotas."],
+    ["pra visitar, ligue depois das seis da tarde.", "pra vi-zi-TAR, LI-gui de-POIS das seis da TAR-dyi.", "Para visitarlo, llame después de las seis de la tarde."],
+  ], questions: [
+    ["Tienes un perro. ¿Lo puedes rentar?", "No, no aceptan mascotas", "Sí", "Solo con más depósito"],
+    ["¿Qué pagas aparte de la renta?", "La luz y el internet", "El agua", "Nada"],
+    ["¿Cuándo debes llamar?", "Después de las seis de la tarde", "Antes de las seis", "En la mañana"],
+  ] },
+  { key: "shop-email", level: "B1", after: "complaints", voice: "female", title: "Un correo a una tienda", kind: "Un correo", lines: [
+    ["bom dia. há duas semanas, eu comprei uma luminária na sua loja.", "bõ DYI-a. a DU-as se-MA-nas, eu kõ-PREI U-ma lu-mi-NA-ria na SU-a LÓ-zha.", "Buenos días. Hace dos semanas compré una lámpara en su tienda."],
+    ["me disseram que ela chegava em três dias, mas chegou ontem.", "mi dyi-SÉ-rãu ki É-la she-GA-va ẽi treis DYI-as, mas she-GOU Õ-tẽi.", "Me dijeron que llegaba en tres días, pero llegó ayer."],
+    ["além disso, ela está quebrada, e não é da cor que eu pedi.", "a-LẼI DYI-su, É-la is-TA ke-BRA-da, i nãu é da kor ki eu pe-DYI.", "Además, está rota, y no es del color que pedí."],
+    ["eu liguei duas vezes, mas ninguém me ajudou.", "eu li-GUEI DU-as VE-zis, mas nĩ-GUẼI mi a-zhu-DOU.", "Llamé dos veces, pero nadie me ayudó."],
+    ["eu gostaria que vocês trocassem, ou que devolvessem o meu dinheiro.", "eu gos-ta-RI-a ki vo-SEIS tro-KA-sẽi, ou ki de-vou-VE-sẽi u meu dyi-ÑEI-ru.", "Me gustaría que me la cambiaran, o que me devolvieran mi dinero."],
+    ["obrigada pela ajuda. Ana Torres", "o-bri-GA-da PE-la a-ZHU-da. A-na TO-jis", "Gracias por su ayuda. Ana Torres"],
+  ], questions: [
+    ["¿Qué compró Ana?", "Una lámpara", "Una mesa", "Un teléfono"],
+    ["¿Cuántas cosas están mal con la lámpara?", "Dos: está rota y es del color equivocado", "Una: está rota", "Ninguna: solo llegó tarde"],
+    ["¿Qué quiere ella?", "Una nueva o su dinero", "Un descuento", "Una llamada"],
+  ] },
+  { key: "the-wallet", level: "B1", after: "work", voice: null, title: "La billetera", kind: "Un cuento", lines: [
+    ["o Mateus estava no ônibus quando viu uma carteira no chão.", "u ma-TEUS is-TA-va nu Ô-ni-bus KUÃ-du viu U-ma kar-TEI-ra nu shãu.", "Mateus estaba en el autobús cuando vio una billetera en el piso."],
+    ["dentro tinha muito dinheiro, e a foto de uma família.", "DẼ-tru CHI-ña MŨI-tu dyi-ÑEI-ru, i a FÓ-tu dyi U-ma fa-MI-lia.", "Adentro había mucho dinero y la foto de una familia."],
+    ["um amigo disse pra ele: se eu fosse você, eu não diria nada.", "ũ a-MI-gu DYI-si pra E-li: si eu FO-si vo-SE, eu nãu dyi-RI-a NA-da.", "Un amigo le dijo: si yo fuera tú, no diría nada."],
+    ["mas o Mateus procurou o endereço, e foi na casa naquela mesma noite.", "mas u ma-TEUS pro-ku-ROU u ẽ-de-RE-su, i foi na KA-za na-KÉ-la MEZ-ma NOI-chi.", "Pero Mateus buscó la dirección y fue a la casa esa misma noche."],
+    ["uma senhora abriu a porta. quando ela viu a carteira, começou a chorar.", "U-ma se-ÑO-ra a-BRIU a PÓR-ta. KUÃ-du É-la viu a kar-TEI-ra, ko-me-SOU a sho-RAR.", "Una señora abrió la puerta. Cuando vio la billetera, empezó a llorar."],
+    ["era o dinheiro pra operação do filho dela.", "É-ra u dyi-ÑEI-ru pra o-pe-ra-SÃU du FI-liu DÉ-la.", "Era el dinero para la operación de su hijo."],
+    ["ela perguntou como podia agradecer. ele disse: com um café.", "É-la per-gũ-TOU KO-mu po-DYI-a a-gra-de-SER. E-li DYI-si: kõ ũ ka-FÉ.", "Ella le preguntó cómo podía darle las gracias. Él dijo: con un café."],
+  ], questions: [
+    ["¿Dónde encontró Mateus la billetera?", "En un autobús", "En un café", "En la casa de la señora"],
+    ["Según su amigo, ¿qué debía hacer?", "No decir nada", "Ir a la policía", "Buscar la dirección"],
+    ["¿Para qué era el dinero?", "Para la operación de un hijo", "Para un viaje", "Para la renta"],
+    ["¿Qué pidió Mateus?", "Un café", "Dinero", "Nada"],
+  ] },
+  { key: "friend-letter", level: "B1", after: "sharing-faith", voice: "female", title: "Noticias de una amiga", kind: "Una carta", lines: [
+    ["querida Sara, espero que você e a sua família estejam bem.", "ke-RI-da SA-ra, is-PÉ-ru ki vo-SE i a SU-a fa-MI-lia is-TE-zhãu bẽi.", "Querida Sara: espero que tú y tu familia estén bien."],
+    ["minha mãe já saiu do hospital, graças a Deus.", "MI-ña mãi zha sa-IU du os-pi-TAU, GRA-sas a deus.", "Mi mamá ya salió del hospital, gracias a Dios."],
+    ["quando ela estava doente, eu tinha muito medo, e não conseguia dormir.", "KUÃ-du É-la is-TA-va do-Ẽ-chi, eu CHI-ña MŨI-tu ME-du, i nãu kõ-se-GUI-a dor-MIR.", "Cuando estaba enferma, yo tenía mucho miedo y no podía dormir."],
+    ["uma noite, eu li um versículo: não tenha medo, porque eu estou com você.", "U-ma NOI-chi, eu li ũ ver-SI-ku-lu: nãu TE-ña ME-du, pur-KE eu is-TOU kõ vo-SE.", "Una noche leí un versículo: no tengas miedo, porque yo estoy contigo."],
+    ["desde aquele dia, eu sinto paz. eu sei que você orou por nós.", "DEZ-dyi a-KE-li DYI-a, eu SĨ-tu pais. eu sei ki vo-SE o-ROU pur nós.", "Desde ese día siento paz. Sé que oraste por nosotros."],
+    ["eu queria que você viesse no Natal. a gente está com saudade!", "eu ke-RI-a ki vo-SE vi-É-si nu na-TAU. a ZHẼ-chi is-TA kõ sau-DA-dyi!", "Me gustaría que vinieras en Navidad. ¡Te extrañamos!"],
+  ], questions: [
+    ["¿Cómo está la mamá ahora?", "Ya salió del hospital", "Sigue en el hospital", "Está de visita con Sara"],
+    ["¿Qué ayudó a la amiga a tener paz?", "Un versículo que leyó", "Una medicina", "Una llamada"],
+    ["¿Qué quiere ella?", "Que Sara venga en Navidad", "Que Sara escriba más", "Poder viajar"],
+  ] },
 ];
